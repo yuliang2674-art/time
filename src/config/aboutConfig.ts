@@ -1,7 +1,7 @@
 export const aboutConfig = {
   // 页面标题与描述；src/content/pages/about.md 的 frontmatter 优先
   pageTitle: "关于",
-  pageDescription: "时间的自我介绍",
+  pageDescription: "时间的自我介绍111",
 
   // 显示在名字下方的一句话简介；名字与头像来自 siteConfig 的 owner 与 gravatarUrl
   tagline: "Misthaven 主题作者。这里是主题的演示站点，页面上的内容都可以换成你自己的。",
